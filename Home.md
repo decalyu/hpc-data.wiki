@@ -127,7 +127,7 @@ playstore_df.head()  # Show cleaned data table
 
 ---
 
-## 🎨  **4: Data Visualization**
+## 🎨  **5: Data Visualization**
 
 ### 📊 **Bar Chart: Trending Video Categories**
 
@@ -214,7 +214,7 @@ plt.show()  # Display the plot
 
 ---
 
-## 💾 **5: Save and Transfer Cleaned Data**
+## 💾 **6: Save and Transfer Cleaned Data**
 
 ### **Step 14: Save the Cleaned Dataset on HPC**
 
@@ -248,7 +248,7 @@ playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 
 ---
 
-## 🎯 **6. Wrap-Up & Next Steps**
+## 🎯 **7. Wrap-Up & Next Steps**
 
 🎉 Congratulations! You learned how to:
 
