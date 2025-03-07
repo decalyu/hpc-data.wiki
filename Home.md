@@ -19,14 +19,14 @@
 
 ## 📚 **Step 2: Download and Load the Dataset**
 
-### **Download Bike Sharing Dataset**
+### **Download YouTube Trending Videos Dataset**
 
 1️⃣ Open the **HPC Terminal** in JupyterLab.  
 2️⃣ Run the following command to download the dataset:
 ```bash
-mkdir -p ~/bike_sharing && cd ~/bike_sharing
-wget https://archive.ics.uci.edu/ml/machine-learning-databases/00275/Bike-Sharing-Dataset.zip
-unzip Bike-Sharing-Dataset.zip
+mkdir -p ~/youtube_trending && cd ~/youtube_trending
+kaggle datasets download -d datasnaek/youtube-new
+unzip youtube-new.zip
 ```
 
 ### **Load the Dataset in Jupyter Notebook**
@@ -36,7 +36,7 @@ Copy and paste the following code into a new code cell in your Jupyter Notebook:
 import pandas as pd  # Pandas helps us work with structured data like tables
 
 # Load the dataset
-file_path = "~/bike_sharing/day.csv"
+file_path = "~/youtube_trending/USvideos.csv"
 df = pd.read_csv(file_path)
 
 # Display the first few rows
@@ -56,12 +56,12 @@ print(df.isnull().sum())  # Shows count of missing values in each column
 
 2️⃣ **Convert date column:**  
 ```python
-df["dteday"] = pd.to_datetime(df["dteday"])  # Convert to datetime format
+df["publish_time"] = pd.to_datetime(df["publish_time"])  # Convert to datetime format
 ```
 
 3️⃣ **Drop unnecessary columns:**  
 ```python
-df.drop(["instant"], axis=1, inplace=True)  # Remove column that isn't needed
+df.drop_duplicates(inplace=True)  # Remove duplicate entries
 ```
 
 ✅ Now your data is clean and ready for analysis!
@@ -70,36 +70,29 @@ df.drop(["instant"], axis=1, inplace=True)  # Remove column that isn't needed
 
 ## 📊 **Step 4: Data Visualization**
 
-### **1. Histogram: Rental Count Distribution**
+### **1. Trending Video Categories**
 ```python
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-sns.histplot(df["cnt"], bins=30, kde=True)
-plt.title("Distribution of Bike Rentals")
+plt.figure(figsize=(12, 5))
+sns.countplot(x=df["category_id"])
+plt.title("Trending Videos by Category")
+plt.xlabel("Category ID")
+plt.ylabel("Count")
 plt.show()
 ```
-✅ This will show how rental counts are distributed across the dataset.
+✅ This will show the distribution of trending videos across different categories.
 
-### **2. Scatter Plot: Temperature vs. Rentals**
+### **2. Engagement Analysis: Likes vs. Dislikes**
 ```python
-sns.scatterplot(x=df["temp"], y=df["cnt"])
-plt.xlabel("Temperature")
-plt.ylabel("Bike Rentals")
-plt.title("Bike Rentals vs Temperature")
+sns.scatterplot(x=df["likes"], y=df["dislikes"])
+plt.xlabel("Likes")
+plt.ylabel("Dislikes")
+plt.title("Likes vs. Dislikes on Trending Videos")
 plt.show()
 ```
-✅ This will help us see if temperature affects bike rentals.
-
-### **3. Box Plot: Rentals on Different Weekdays**
-```python
-sns.boxplot(x=df["weekday"], y=df["cnt"])
-plt.xlabel("Weekday (0=Sunday, 6=Saturday)")
-plt.ylabel("Bike Rentals")
-plt.title("Bike Rentals by Weekday")
-plt.show()
-```
-✅ This helps identify usage trends across the week.
+✅ This will help analyze the engagement dynamics on trending videos.
 
 ---
 
@@ -107,13 +100,13 @@ plt.show()
 
 ### **Save the Cleaned Dataset on HPC**
 ```python
-df.to_csv("~/bike_sharing/cleaned_bike_sharing.csv", index=False)
+df.to_csv("~/youtube_trending/cleaned_youtube_trending.csv", index=False)
 ```
 
 ### **Download Data to Your Local Machine**
 On your local terminal, run:
 ```bash
-scp your_username@csusb-hpc.edu:~/bike_sharing/cleaned_bike_sharing.csv .
+scp your_username@csusb-hpc.edu:~/youtube_trending/cleaned_youtube_trending.csv .
 ```
 ✅ Now you have the cleaned dataset on your local computer!
 
@@ -137,4 +130,6 @@ scp your_username@csusb-hpc.edu:~/bike_sharing/cleaned_bike_sharing.csv .
 - [Seaborn Documentation](https://seaborn.pydata.org/)  
 
 🎉 **You did it! Keep exploring AI, and see you at the next workshop!** 🚀
+
+
 
