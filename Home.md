@@ -1,127 +1,264 @@
-# 🚀✨ **Workshop 2: 📊 Visualizing AI Data on CSUSB HPC!** ✨🚀
+# 🚀✨ **Workshop 2: 📊 Visualize AI Data!** ✨🚀
 
-## 🎯 **Goal**
+# 🎯 **Goal**
 
-📊 Learn how to **access CSUSB HPC, clean, analyze, and visualize** real-world datasets using Python tools like Pandas and Seaborn. No prior experience needed—just bring your **curiosity and creativity**! 🚀
+📊 Learn how to **clean, analyze, and visualize** real-world datasets using Python tools like Pandas and Seaborn. No prior experience needed—just bring your **curiosity and creativity**! 🚀
+
+---
+## 📌 **What You Will Learn 🧠💡**
+
+✅ How to access and navigate CSUSB HPC & JupyterLab 🖥️  
+✅ How to manage and preprocess datasets on HPC 📂🔍  
+✅ How to clean messy data and handle missing values efficiently 🧹✨  
+✅ How to analyze data trends using Python tools 📈📉  
+✅ How to visualize insights with Seaborn & Matplotlib 🎨📊  
+✅ Hands-on coding with HPC for high-performance data exploration 🚀  
 
 ---
 
-## 📌 **Step 1: Access CSUSB HPC and Launch JupyterLab**
 
-1️⃣ Open your browser and go to **[CSUSB HPC Portal](https://csusb-hpc.nrp-nautilus.io/)**.  
-2️⃣ Log in with your **CSUSB HPC credentials**.  
-3️⃣ Click on **JupyterLab** to launch the interactive environment.  
-4️⃣ In JupyterLab, open a new notebook:  
-   - Click **File** → **New Notebook**.  
-   - Select **Python 3 (ipykernel)** as the kernel. ✅  
+## 🔍 **1: Access HPC Terminal via JupyterHub**
+
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io).
+
+2️⃣ Click **CI Logon** to log in using your school account.
+
+3️⃣ After logging in, open your **HPC Terminal** within JupyterLab.
+
+✅ You're ready to go!
 
 ---
 
-## 📚 **Step 2: Download and Load the Dataset**
+## 💻 **2. Install Dependencies, Setup Kaggle, and Download Dataset**
 
-### **Download YouTube Trending Videos Dataset**
-
-1️⃣ Open the **HPC Terminal** in JupyterLab.  
-2️⃣ Run the following command to download the dataset:
+### **Step 1: Open Terminal in JupyterLab**
+1️⃣ **Click Terminal to open a command-line interface**  
+2️⃣ In the terminal, paste and run the following commands:
 ```bash
-mkdir -p ~/youtube_trending && cd ~/youtube_trending
-kaggle datasets download -d datasnaek/youtube-new
-unzip youtube-new.zip
+# Install essential Python libraries for data analysis and visualization
+pip install --user pandas seaborn matplotlib kaggle  
+# Temporarily add Kaggle to your system PATH
+export PATH=~/.local/bin:$PATH  
+# Permanently add Kaggle to your system PATH
+echo 'export PATH=~/.local/bin:$PATH' >> ~/.bashrc  
+# Apply the changes immediately
+source ~/.bashrc  
+# Create a new directory for your dataset and navigate into it
+mkdir -p ~/playstore_data && cd ~/playstore_data  
+# Download the Google Playstore dataset from Kaggle
+kaggle datasets download -d gauthamp10/google-playstore-apps  
+# Unzip the downloaded dataset
+unzip google-playstore-apps.zip  
+# List the extracted files to confirm successful download
+ls -lh  
 ```
+###  **Step 2: Run the Code**
 
-### **Load the Dataset in Jupyter Notebook**
+▶ **Click Run (▶) and check the output.**
 
-Copy and paste the following code into a new code cell in your Jupyter Notebook:
-```python
-import pandas as pd  # Pandas helps us work with structured data like tables
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad04a-c6ec-8011-ad7b-09641bf45380)
 
-# Load the dataset
-file_path = "~/youtube_trending/USvideos.csv"
-df = pd.read_csv(file_path)
+✅ Dependencies installed, Kaggle configured, and dataset downloaded successfully! 🎉
 
-# Display the first few rows
-df.head()
-```
 
-✅ This should display the first few rows of the dataset!
 
 ---
 
-## 🧹 **Step 3: Cleaning the Data**
 
-1️⃣ **Check for missing values:**  
+## 💾 **3: Load the Dataset into Jupyter Notebook**
+
+### **Step 3: Open the /playstore_data/ Directory**
+1️⃣ Navigate to **/playstore_data/** in JupyterLab.  
+2️⃣ Inside the folder, create a new **Python 3 (ipykernel)** notebook.  
+
+### **Step 4: Run the Following Code in a New Cell**
+1️⃣ In the next available cell, add the following code.
+
+2️⃣ Paste and run the following code:
 ```python
-print(df.isnull().sum())  # Shows count of missing values in each column
+!pip install pandas 
+import pandas as pd  # Pandas helps us handle structured data
+
+# Load the Google Playstore dataset into a DataFrame
+playstore_df = pd.read_csv("~/playstore_data/Google-Playstore.csv")
+
+# Display the first few rows of the dataset
+playstore_df.head()
 ```
 
-2️⃣ **Convert date column:**  
-```python
-df["publish_time"] = pd.to_datetime(df["publish_time"])  # Convert to datetime format
-```
+###  **Step 5: Run the Code**
 
-3️⃣ **Drop unnecessary columns:**  
-```python
-df.drop_duplicates(inplace=True)  # Remove duplicate entries
-```
+▶ **Click Run (▶) and check the output.**
 
-✅ Now your data is clean and ready for analysis!
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad0ae-d564-8011-ac8c-0108237ee338)
+
+✅ You should now see your dataset displayed! 🎉
+
+
 
 ---
 
-## 📊 **Step 4: Data Visualization**
+## 🧹 **4. Cleaning the Data**
 
-### **1. Trending Video Categories**
+### **Step 6: Run the Following Code in a New Cell**
+
+1️⃣ In the next available cell, add the following code.
+2️⃣ Paste and run the following code:
+
 ```python
-import matplotlib.pyplot as plt
-import seaborn as sns
+# Check for missing values
+print(playstore_df.isnull().sum())  # Shows count of missing values per column
 
-plt.figure(figsize=(12, 5))
-sns.countplot(x=df["category_id"])
-plt.title("Trending Videos by Category")
-plt.xlabel("Category ID")
-plt.ylabel("Count")
-plt.show()
+# Remove missing values and duplicates
+playstore_df.dropna(inplace=True)  # Remove rows with missing values
+playstore_df.drop_duplicates(inplace=True)  # Remove duplicate rows
+
+# Display cleaned dataset
+playstore_df.head()  # Show cleaned data table
 ```
+###  **Step 7: Run the Code**
+
+▶ **Click Run (▶) and check the output.**
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad0fe-1c0c-8011-bf8b-a939a5f6f034)
+
+
+✅ No more missing values! Everything is clean and ready for analysis. 🎉
+
+---
+
+## 🎨  **4: Data Visualization**
+
+### 📊 **Bar Chart: Trending Video Categories**
+
+### **Step 8: Add a New Code Cell**
+
+1️⃣ Click **+ Code** to add another code cell.
+
+2️⃣ Copy and paste the following code:
+
+```python
+import matplotlib.pyplot as plt  # Import Matplotlib for plotting
+import seaborn as sns  # Import Seaborn for advanced visualizations
+
+plt.figure(figsize=(12, 5))  # Set the figure size to make the plot more readable
+sns.countplot(x=df["category_id"])  # Create a count plot to show the distribution of category IDs
+plt.title("Trending Videos by Category")  # Set the title of the plot
+plt.xlabel("Category ID")  # Label the x-axis as "Category ID"
+plt.ylabel("Count")  # Label the y-axis as "Count" to show frequency
+plt.show()  # Display the plot
+
+```
+###  **Step 9: Run the Code**
+
+▶ **Click Run (▶) and check the output.**
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad140-f288-8011-a529-f3cd2ce37bd7)
+
+
 ✅ This will show the distribution of trending videos across different categories.
 
-### **2. Engagement Analysis: Likes vs. Dislikes**
+---
+
+### 📊 **Scatter Plot: Engagement Analysis (Likes vs. Dislikes)**
+
+### **Step 10: Add a New Code Cell**
+
+1️⃣ Click **+ Code** to add another code cell.
+
+2️⃣ Copy and paste the following code:
 ```python
-sns.scatterplot(x=df["likes"], y=df["dislikes"])
-plt.xlabel("Likes")
-plt.ylabel("Dislikes")
-plt.title("Likes vs. Dislikes on Trending Videos")
-plt.show()
+sns.scatterplot(x=df["likes"], y=df["dislikes"])  # Create a scatter plot showing the relationship between likes and dislikes
+plt.xlabel("Likes")  # Label the x-axis as "Likes"
+plt.ylabel("Dislikes")  # Label the y-axis as "Dislikes"
+plt.title("Likes vs. Dislikes on Trending Videos")  # Set the title of the plot
+plt.show()  # Display the plot
 ```
+###  **Step 11: Run the Code**
+
+▶ **Click Run (▶) and check the output.**
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad19b-a288-8011-be1e-5ba3814f23f6)
+
 ✅ This will help analyze the engagement dynamics on trending videos.
 
 ---
 
-## 💾 **Step 5: Save and Transfer Cleaned Data**
+### 📊 **Histogram: App Ratings**
 
-### **Save the Cleaned Dataset on HPC**
+### **Step 12: Add a New Code Cell**
+
+1️⃣ Click **+ Code** to add another code cell.
+
+2️⃣ Copy and paste the following code:
 ```python
-df.to_csv("~/youtube_trending/cleaned_youtube_trending.csv", index=False)
-```
+# Import visualization libraries
+import seaborn as sns  # For beautiful graphs
+import matplotlib.pyplot as plt  # For customizing plots
 
-### **Download Data to Your Local Machine**
-On your local terminal, run:
-```bash
-scp your_username@csusb-hpc.edu:~/youtube_trending/cleaned_youtube_trending.csv .
+# Create a histogram of app ratings
+plt.figure(figsize=(12, 6))  # Set plot size
+sns.histplot(playstore_df["Rating"], bins=30, kde=True)  # Histogram with distribution line
+plt.title("Distribution of App Ratings")  # Chart title
+plt.xlabel("Rating")  # Label for X-axis
+plt.ylabel("Frequency")  # Label for Y-axis
+plt.show()  # Display the plot
 ```
-✅ Now you have the cleaned dataset on your local computer!
+###  **Step 13: Run the Code**
+
+▶ **Click Run (▶) and check the output.**
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad211-0d0c-8011-8135-a47809d946e2)
+
+✅ A colorful histogram appears, showing app rating trends! 🎉
 
 ---
 
-## 🎯 **Next Steps**
+## 💾 **5: Save and Transfer Cleaned Data**
+
+### **Step 14: Save the Cleaned Dataset on HPC**
+
+1️⃣ Click **+ Code** to add another code cell.
+
+2️⃣ Copy and paste the following code:
+
+```python
+playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
+
+```
+###  **Step 15: Run the Code**
+
+▶ **Click Run (▶) and check the output.**
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad26e-8ffc-8011-ad71-81eb63ba4d02)
+
+✅ The cleaned dataset is now saved on HPC.
+
+### **Step 16: Download Data to Your Local Machine via JupyterLab**
+
+1️⃣ Open JupyterLab in your browser.
+
+2️⃣ Navigate to the folder **`youtube_trending`** where your cleaned dataset is stored.
+
+3️⃣ Right-click on **`cleaned_youtube_trending.csv`** and select **Download**.
+
+4️⃣ The file will be saved to your local computer.
+
+✅ Now you have the cleaned dataset on your local machine! 🎉
+
+---
+
+## 🎯 **6. Wrap-Up & Next Steps**
 
 🎉 Congratulations! You learned how to:
+
 ✅ Access CSUSB HPC & JupyterLab 🖥️  
 ✅ Download and load real-world datasets 🔍📂  
 ✅ Clean missing values and preprocess data 🧹✨  
 ✅ Analyze and visualize data with Python 📊🎨  
 ✅ Save and transfer your work from HPC 🚀  
 
-🔜 Next Workshop: **Building an AI Model on HPC! 🤖**  
+🚀 **Next Workshop: Building an AI Model on HPC! 🤖**  
 
 🔗 **Additional Resources:**  
 - [CSUSB HPC Guide](https://csusb-hpc.nrp-nautilus.io/)  
@@ -130,6 +267,7 @@ scp your_username@csusb-hpc.edu:~/youtube_trending/cleaned_youtube_trending.csv 
 - [Seaborn Documentation](https://seaborn.pydata.org/)  
 
 🎉 **You did it! Keep exploring AI, and see you at the next workshop!** 🚀
+
 
 
 
