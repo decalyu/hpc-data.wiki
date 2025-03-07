@@ -19,7 +19,7 @@
 
 ## 🔍 **1: Access HPC Terminal via JupyterHub**
 
-1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io).
+1️⃣ Go to [HPC](https://csusb-hpc.nrp-nautilus.io).
 
 2️⃣ Click **CI Logon** to log in using your school account.
 
