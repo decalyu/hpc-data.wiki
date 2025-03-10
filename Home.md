@@ -261,10 +261,9 @@ playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 🚀 **Next Workshop: Building an AI Model on HPC! 🤖**  
 
 🔗 **Additional Resources:**  
-- [CSUSB HPC Guide](https://csusb-hpc.nrp-nautilus.io/)  
 - [Google Colab](https://colab.research.google.com/)  
-- [Python Pandas](https://pandas.pydata.org/)  
-- [Seaborn Documentation](https://seaborn.pydata.org/)  
+- [Data Visualization](https://colab.research.google.com/notebooks/charts.ipynb)  
+- [Introduction to HPC](https://learn.microsoft.com/en-us/training/modules/data-analytics-microsoft/)  
 
 🎉 **You did it! Keep exploring AI, and see you at the next workshop!** 🚀
 
