@@ -262,7 +262,7 @@ playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 
 🔗 **Additional Resources:**  
 - [Google Colab](https://colab.research.google.com/)  
-- [Data Visualization](https://colab.research.google.com/notebooks/charts.ipynb)  
+- [Introduction of Data Visualization](https://colab.research.google.com/notebooks/charts.ipynb)  
 - [Introduction to HPC](https://learn.microsoft.com/en-us/training/modules/data-analytics-microsoft/)  
 
 🎉 **You did it! Keep exploring AI, and see you at the next workshop!** 🚀
