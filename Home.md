@@ -38,6 +38,7 @@
 
 ### **Step 1: Open Terminal in JupyterLab**
 1️⃣ **Click Terminal to open a command-line interface**  
+
 2️⃣ In the terminal, paste and run the following commands:
 
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cfd2f4-b0ec-8011-9d19-9381a2369495)
@@ -73,6 +74,7 @@ ls -lh
 
 ### **Step 2: Open the /playstore_data/ Directory**
 1️⃣ Navigate to **/playstore_data/** in JupyterLab.  
+
 2️⃣ Inside the folder, create a new **Python 3 (ipykernel)** notebook.  
 
 ### **Step 3: Run the Following Code in a New Cell**
@@ -105,9 +107,10 @@ playstore_df.head()
 ### **Step 4: Run the Following Code in a New Cell**
 
 1️⃣ In the next available cell, add the following code.
+
 2️⃣ Paste and run the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad0fe-1c0c-8011-bf8b-a939a5f6f034)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cfd623-b2e4-8011-a920-cd79f3b128f2)
 
 ```python
 # Check for missing values
@@ -119,6 +122,9 @@ playstore_df.drop_duplicates(inplace=True)  # Remove duplicate rows
 
 # Display cleaned dataset
 playstore_df.head()  # Show cleaned data table
+
+# Check all columns
+print(playstore_df.columns) 
 ```
 
 ▶ **Click Run (▶) and check the output.**
@@ -146,7 +152,7 @@ import matplotlib.pyplot as plt  # Import Matplotlib for creating plots
 import seaborn as sns  # Import Seaborn for advanced data visualization
 
 # Set the figure size for better readability
-plt.figure(figsize=(12, 5))
+plt.figure(figsize=(12, 8))
 # Create a count plot to visualize the number of apps in each category
 # `order` ensures that categories are displayed in descending order based on frequency
 sns.countplot(y=playstore_df["Category"], order=playstore_df["Category"].value_counts().index)
@@ -164,11 +170,9 @@ plt.show()
 
 ▶ **Click Run (▶) and check the output.**
 
-🎯 Challenge: Reclassify App Categories!
+🎯 Challenge: Modify the dataset by changing the x-axis column in the bar chart from "Category" to "Content Rating".
 
-Modify the dataset by changing the category of two apps to "Productivity" to observe how it affects the visualization.
-
-💡Extra Tip: Choose apps from different categories and compare changes in the bar chart.
+💡 Extra Tip: Edit the sns.countplot(x=playstore_df["Category"]) section and replace "Category" with "Content Rating".
 
 ✅ This will show the distribution of trending videos across different categories.
 
