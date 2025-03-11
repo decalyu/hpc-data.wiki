@@ -40,7 +40,7 @@
 1️⃣ **Click Terminal to open a command-line interface**  
 2️⃣ In the terminal, paste and run the following commands:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad04a-c6ec-8011-ad7b-09641bf45380)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cfd2f4-b0ec-8011-9d19-9381a2369495)
 
 ```bash
 # Install essential Python libraries for data analysis and visualization
@@ -139,18 +139,26 @@ playstore_df.head()  # Show cleaned data table
 
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad140-f288-8011-a529-f3cd2ce37bd7)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cfd33d-4c88-8011-bb42-42bf827bb5b1)
 
 ```python
-import matplotlib.pyplot as plt  # Import Matplotlib for plotting
-import seaborn as sns  # Import Seaborn for advanced visualizations
+import matplotlib.pyplot as plt  # Import Matplotlib for creating plots
+import seaborn as sns  # Import Seaborn for advanced data visualization
 
-plt.figure(figsize=(12, 5))  # Set the figure size to make the plot more readable
-sns.countplot(x=df["category_id"])  # Create a count plot to show the distribution of category IDs
-plt.title("Trending Videos by Category")  # Set the title of the plot
-plt.xlabel("Category ID")  # Label the x-axis as "Category ID"
-plt.ylabel("Count")  # Label the y-axis as "Count" to show frequency
-plt.show()  # Display the plot
+# Set the figure size for better readability
+plt.figure(figsize=(12, 5))
+# Create a count plot to visualize the number of apps in each category
+# `order` ensures that categories are displayed in descending order based on frequency
+sns.countplot(y=playstore_df["Category"], order=playstore_df["Category"].value_counts().index)
+# Set the title of the plot to describe the visualization
+plt.title("Most Common App Categories")  
+# Label the x-axis as "Count" to indicate the number of apps in each category
+plt.xlabel("Count")  
+# Label the y-axis as "Category" to show different app categories
+plt.ylabel("Category")  
+# Display the plot
+plt.show()
+
 
 ```
 
@@ -174,14 +182,22 @@ Modify the dataset by changing the category of two apps to "Productivity" to obs
 
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad19b-a288-8011-be1e-5ba3814f23f6)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cfd381-d25c-8011-87d7-fb11026ac137)
 
 ```python
-sns.scatterplot(x=df["likes"], y=df["dislikes"])  # Create a scatter plot showing the relationship between likes and dislikes
-plt.xlabel("Likes")  # Label the x-axis as "Likes"
-plt.ylabel("Dislikes")  # Label the y-axis as "Dislikes"
-plt.title("Likes vs. Dislikes on Trending Videos")  # Set the title of the plot
-plt.show()  # Display the plot
+# Set the figure size to improve readability
+plt.figure(figsize=(10, 5))
+# Create a scatter plot showing the relationship between the number of ratings and the app rating
+sns.scatterplot(x=playstore_df["Rating Count"], y=playstore_df["Rating"])
+# Set the x-axis label to indicate the number of ratings an app has received
+plt.xlabel("Number of Ratings")  
+# Set the y-axis label to indicate the app's rating score
+plt.ylabel("App Rating")  
+# Set the title to provide context about the visualization
+plt.title("Ratings vs. Rating Count")  
+# Display the plot
+plt.show()
+
 ```
 
 ▶ **Click Run (▶) and check the output.**
@@ -201,10 +217,6 @@ plt.show()  # Display the plot
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad211-0d0c-8011-8135-a47809d946e2)
 
 ```python
-# Import visualization libraries
-import seaborn as sns  # For beautiful graphs
-import matplotlib.pyplot as plt  # For customizing plots
-
 # Create a histogram of app ratings
 plt.figure(figsize=(12, 6))  # Set plot size
 sns.histplot(playstore_df["Rating"], bins=30, kde=True)  # Histogram with distribution line
