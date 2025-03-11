@@ -44,21 +44,20 @@
 
 ```bash
 # Install essential Python libraries for data analysis and visualization
-pip install --user pandas seaborn matplotlib kaggle  
-# Temporarily add Kaggle to your system PATH
-export PATH=~/.local/bin:$PATH  
-# Permanently add Kaggle to your system PATH
-echo 'export PATH=~/.local/bin:$PATH' >> ~/.bashrc  
-# Apply the changes immediately
-source ~/.bashrc  
-# Create a new directory for your dataset and navigate into it
-mkdir -p ~/playstore_data && cd ~/playstore_data  
-# Download the Google Playstore dataset from Kaggle
-kaggle datasets download -d gauthamp10/google-playstore-apps  
-# Unzip the downloaded dataset
-unzip google-playstore-apps.zip  
-# List the extracted files to confirm successful download
-ls -lh  
+pip install --user pandas seaborn matplotlib 
+
+# Create a dataset storage directory
+mkdir -p ~/playstore_data && cd ~/playstore_data
+
+# Download Kaggle dataset
+curl -L -o google-playstore-apps.zip \
+  https://www.kaggle.com/api/v1/datasets/download/gauthamp10/google-playstore-apps
+
+# Unzip dataset
+unzip google-playstore-apps.zip
+
+# List extracted files
+ls -lh
 ```
 
 ▶ **Click Run (▶) and check the output.**
@@ -84,7 +83,6 @@ ls -lh
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad0ae-d564-8011-ac8c-0108237ee338)
 
 ```python
-!pip install pandas 
 import pandas as pd  # Pandas helps us handle structured data
 
 # Load the Google Playstore dataset into a DataFrame
