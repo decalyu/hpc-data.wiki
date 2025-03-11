@@ -19,11 +19,13 @@
 
 ## 🔍 **1: Access HPC Terminal via JupyterHub**
 
-1️⃣ Go to [HPC](https://csusb-hpc.nrp-nautilus.io).
+1️⃣ Go to [CSUSBHPC](https://csusb-hpc.nrp-nautilus.io).
 
 2️⃣ Click **CI Logon** to log in using your school account.
 
-3️⃣ After logging in, open your **HPC Terminal** within JupyterLab.
+3️⃣ Select the GPU model that best fits your needs
+
+4️⃣ After logging in, Welcome to JupyterLab.
 
 ✅ You're ready to go!
 
