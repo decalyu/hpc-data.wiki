@@ -1,4 +1,4 @@
-# 🚀✨ **Workshop 2: 📊 Visualize AI Data!** ✨🚀
+# 🚀✨ **Workshop 2: 📊 Visualize AI Data on HPC!** ✨🚀
 
 # 🎯 **Goal**
 
@@ -7,19 +7,22 @@
 ---
 ## 📌 **What You Will Learn 🧠💡**
 
-✅ How to access and navigate CSUSB HPC & JupyterLab 🖥️  
-✅ How to manage and preprocess datasets on HPC 📂🔍  
-✅ How to clean messy data and handle missing values efficiently 🧹✨  
-✅ How to analyze data trends using Python tools 📈📉  
-✅ How to visualize insights with Seaborn & Matplotlib 🎨📊  
-✅ Hands-on coding with HPC for high-performance data exploration 🚀  
+✅ Access HPC Terminal via JupyterHub – Log in and navigate CSUSB HPC 🖥️
+
+✅ Install Dependencies and Download Dataset – Set up tools and fetch real-world data 📂🔍
+
+✅ Load and Clean the Dataset – Handle missing values and prepare data for analysis 🧹✨
+
+✅ Visualize Data with Charts – Create bar charts, scatter plots, and histograms 📊🎨
+
+✅ Save and Transfer Cleaned Data – Store processed data and download it locally 💾🔄
 
 ---
 
 
 ## 🔍 **1: Access HPC Terminal via JupyterHub**
 
-1️⃣ Go to [CSUSBHPC](https://csusb-hpc.nrp-nautilus.io).
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io).
 
 2️⃣ Click **CI Logon** to log in using your school account.
 
@@ -36,6 +39,9 @@
 ### **Step 1: Open Terminal in JupyterLab**
 1️⃣ **Click Terminal to open a command-line interface**  
 2️⃣ In the terminal, paste and run the following commands:
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad04a-c6ec-8011-ad7b-09641bf45380)
+
 ```bash
 # Install essential Python libraries for data analysis and visualization
 pip install --user pandas seaborn matplotlib kaggle  
@@ -54,11 +60,8 @@ unzip google-playstore-apps.zip
 # List the extracted files to confirm successful download
 ls -lh  
 ```
-###  **Step 2: Run the Code**
 
 ▶ **Click Run (▶) and check the output.**
-
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad04a-c6ec-8011-ad7b-09641bf45380)
 
 ✅ Dependencies installed, Kaggle configured, and dataset downloaded successfully! 🎉
 
@@ -69,14 +72,17 @@ ls -lh
 
 ## 💾 **3: Load the Dataset into Jupyter Notebook**
 
-### **Step 3: Open the /playstore_data/ Directory**
+### **Step 2: Open the /playstore_data/ Directory**
 1️⃣ Navigate to **/playstore_data/** in JupyterLab.  
 2️⃣ Inside the folder, create a new **Python 3 (ipykernel)** notebook.  
 
-### **Step 4: Run the Following Code in a New Cell**
+### **Step 3: Run the Following Code in a New Cell**
 1️⃣ In the next available cell, add the following code.
 
 2️⃣ Paste and run the following code:
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad0ae-d564-8011-ac8c-0108237ee338)
+
 ```python
 !pip install pandas 
 import pandas as pd  # Pandas helps us handle structured data
@@ -88,11 +94,7 @@ playstore_df = pd.read_csv("~/playstore_data/Google-Playstore.csv")
 playstore_df.head()
 ```
 
-###  **Step 5: Run the Code**
-
 ▶ **Click Run (▶) and check the output.**
-
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad0ae-d564-8011-ac8c-0108237ee338)
 
 ✅ You should now see your dataset displayed! 🎉
 
@@ -102,10 +104,12 @@ playstore_df.head()
 
 ## 🧹 **4. Cleaning the Data**
 
-### **Step 6: Run the Following Code in a New Cell**
+### **Step 4: Run the Following Code in a New Cell**
 
 1️⃣ In the next available cell, add the following code.
 2️⃣ Paste and run the following code:
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad0fe-1c0c-8011-bf8b-a939a5f6f034)
 
 ```python
 # Check for missing values
@@ -118,11 +122,9 @@ playstore_df.drop_duplicates(inplace=True)  # Remove duplicate rows
 # Display cleaned dataset
 playstore_df.head()  # Show cleaned data table
 ```
-###  **Step 7: Run the Code**
 
 ▶ **Click Run (▶) and check the output.**
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad0fe-1c0c-8011-bf8b-a939a5f6f034)
 
 
 ✅ No more missing values! Everything is clean and ready for analysis. 🎉
@@ -133,11 +135,13 @@ playstore_df.head()  # Show cleaned data table
 
 ### 📊 **Bar Chart: Trending Video Categories**
 
-### **Step 8: Add a New Code Cell**
+### **Step 5: Add a New Code Cell**
 
 1️⃣ Click **+ Code** to add another code cell.
 
 2️⃣ Copy and paste the following code:
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad140-f288-8011-a529-f3cd2ce37bd7)
 
 ```python
 import matplotlib.pyplot as plt  # Import Matplotlib for plotting
@@ -151,12 +155,14 @@ plt.ylabel("Count")  # Label the y-axis as "Count" to show frequency
 plt.show()  # Display the plot
 
 ```
-###  **Step 9: Run the Code**
 
 ▶ **Click Run (▶) and check the output.**
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad140-f288-8011-a529-f3cd2ce37bd7)
+🎯 Challenge: Reclassify App Categories!
 
+Modify the dataset by changing the category of two apps to "Productivity" to observe how it affects the visualization.
+
+💡Extra Tip: Choose apps from different categories and compare changes in the bar chart.
 
 ✅ This will show the distribution of trending videos across different categories.
 
@@ -164,11 +170,14 @@ plt.show()  # Display the plot
 
 ### 📊 **Scatter Plot: Engagement Analysis (Likes vs. Dislikes)**
 
-### **Step 10: Add a New Code Cell**
+### **Step 6: Add a New Code Cell**
 
 1️⃣ Click **+ Code** to add another code cell.
 
 2️⃣ Copy and paste the following code:
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad19b-a288-8011-be1e-5ba3814f23f6)
+
 ```python
 sns.scatterplot(x=df["likes"], y=df["dislikes"])  # Create a scatter plot showing the relationship between likes and dislikes
 plt.xlabel("Likes")  # Label the x-axis as "Likes"
@@ -176,11 +185,8 @@ plt.ylabel("Dislikes")  # Label the y-axis as "Dislikes"
 plt.title("Likes vs. Dislikes on Trending Videos")  # Set the title of the plot
 plt.show()  # Display the plot
 ```
-###  **Step 11: Run the Code**
 
 ▶ **Click Run (▶) and check the output.**
-
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad19b-a288-8011-be1e-5ba3814f23f6)
 
 ✅ This will help analyze the engagement dynamics on trending videos.
 
@@ -188,11 +194,14 @@ plt.show()  # Display the plot
 
 ### 📊 **Histogram: App Ratings**
 
-### **Step 12: Add a New Code Cell**
+### **Step 7: Add a New Code Cell**
 
 1️⃣ Click **+ Code** to add another code cell.
 
 2️⃣ Copy and paste the following code:
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad211-0d0c-8011-8135-a47809d946e2)
+
 ```python
 # Import visualization libraries
 import seaborn as sns  # For beautiful graphs
@@ -206,11 +215,8 @@ plt.xlabel("Rating")  # Label for X-axis
 plt.ylabel("Frequency")  # Label for Y-axis
 plt.show()  # Display the plot
 ```
-###  **Step 13: Run the Code**
 
 ▶ **Click Run (▶) and check the output.**
-
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad211-0d0c-8011-8135-a47809d946e2)
 
 ✅ A colorful histogram appears, showing app rating trends! 🎉
 
@@ -218,25 +224,25 @@ plt.show()  # Display the plot
 
 ## 💾 **6: Save and Transfer Cleaned Data**
 
-### **Step 14: Save the Cleaned Dataset on HPC**
+### **Step 8: Save the Cleaned Dataset on HPC**
 
 1️⃣ Click **+ Code** to add another code cell.
 
 2️⃣ Copy and paste the following code:
 
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad26e-8ffc-8011-ad71-81eb63ba4d02)
 ```python
 playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 
 ```
-###  **Step 15: Run the Code**
 
 ▶ **Click Run (▶) and check the output.**
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad26e-8ffc-8011-ad71-81eb63ba4d02)
 
 ✅ The cleaned dataset is now saved on HPC.
 
-### **Step 16: Download Data to Your Local Machine via JupyterLab**
+### **Step 9: Download Data to Your Local Machine via JupyterLab**
 
 1️⃣ Open JupyterLab in your browser.
 
@@ -262,10 +268,12 @@ playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 
 🚀 **Next Workshop: Building an AI Model on HPC! 🤖**  
 
-🔗 **Additional Resources:**  
-- [Google Colab](https://colab.research.google.com/)  
-- [Introduction of Data Visualization](https://colab.research.google.com/notebooks/charts.ipynb)  
-- [Introduction to HPC](https://learn.microsoft.com/en-us/training/modules/data-analytics-microsoft/)  
+## 🔗 **Additional Resources**  
+
+- [JupyterBook: Introduction](https://jupyterbook.org/en/stable/intro.html) 📖  
+- [JupyterBook: Interactive data visualization](https://jupyterbook.org/en/stable/interactive/interactive.html) 🎛️  
+- [Microsoft Learn: Introduction to HPC & Big Data](https://learn.microsoft.com/en-us/training/modules/explore-hpc-big-data/) 🖥️  
+- [NVIDIA HPC Documentation](https://developer.nvidia.com/hpc-sdk) 🚀  
 
 🎉 **You did it! Keep exploring AI, and see you at the next workshop!** 🚀
 
