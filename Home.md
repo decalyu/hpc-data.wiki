@@ -273,7 +273,6 @@ playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 - [JupyterBook: Introduction](https://jupyterbook.org/en/stable/intro.html) 📖  
 - [JupyterBook: Interactive data visualization](https://jupyterbook.org/en/stable/interactive/interactive.html) 🎛️  
 - [Microsoft Learn: Introduction to HPC & Big Data](https://learn.microsoft.com/en-us/training/modules/explore-hpc-big-data/) 🖥️  
-- [NVIDIA HPC Documentation](https://developer.nvidia.com/hpc-sdk) 🚀  
 
 🎉 **You did it! Keep exploring AI, and see you at the next workshop!** 🚀
 
