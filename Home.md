@@ -2,7 +2,7 @@
 
 ## 🎯 **Goal**
 
-📊 Learn how to **clean, analyze, and visualize** real-world datasets using Python tools like Pandas and Seaborn. No prior experience needed—just bring your **curiosity and creativity**! 🚀
+🚀 Learn to clean, analyze, and visualize real-world datasets on HPC using Python tools like Pandas, Seaborn, and Matplotlib. Gain hands-on experience in data preprocessing, chart creation, and result interpretation while working in JupyterLab. No prior experience needed—just bring your curiosity! 🌟
 
 ---
 ## 📌 **What You Will Learn 🧠💡**
@@ -32,7 +32,7 @@
 1️⃣ **Click Terminal to open a command-line interface** <br> 
 2️⃣ In the terminal, paste and run the following commands:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0edbf-a464-8011-b60f-390ee696fcdb)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11672-d9f8-8011-a6be-87ad2ad65d11)
 
 ```bash
 # Install essential Python libraries for data analysis and visualization
@@ -71,7 +71,7 @@ ls -lh
 1️⃣ In the next available cell, add the following code.<br>
 2️⃣ Paste and run the following code:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0ee35-6248-8011-a0d8-5578e5d315ed)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d116b9-5134-8011-aad6-e89a0e557ef9)
 
 ```python
 import pandas as pd  # Pandas helps us handle structured data
@@ -98,7 +98,7 @@ playstore_df.head()
 1️⃣ In the next available cell, add the following code.<br>
 2️⃣ Paste and run the following code:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0eea7-73f4-8011-ab8a-733fa16ebe03)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11701-ff08-8011-8fc1-687e777accba)
 
 ```python
 # Check for missing values
@@ -130,7 +130,7 @@ print(playstore_df.columns)
 1️⃣ Click **+ Code** to add another code cell.<br>
 2️⃣ Copy and paste the following code:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0ef0d-dfd4-8011-a30d-fa243b4e6518)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11733-c80c-8011-9c74-130a75d07642)
 
 ```python
 import matplotlib.pyplot as plt  # Import Matplotlib for creating plots
@@ -172,7 +172,7 @@ plt.show()
 1️⃣ Click **+ Code** to add another code cell.<br>
 2️⃣ Copy and paste the following code:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0ef8e-3478-8011-8cc7-63dcd03313e2)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11768-5ba8-8011-88dc-47e2fd105b26)
 
 ```python
 # Set the figure size to improve readability
@@ -203,7 +203,7 @@ plt.show()
 1️⃣ Click **+ Code** to add another code cell.<br>
 2️⃣ Copy and paste the following code:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0efd8-4ac8-8011-a311-6e17f5460971)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d1179a-73b8-8011-918d-11a79164a854)
 
 ```python
 # Create a histogram of app ratings
@@ -231,7 +231,7 @@ plt.show()  # Display the plot
 2️⃣ Copy and paste the following code:<br>
 
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0f014-0544-8011-a6b7-7b2eeebfa10f)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d117e7-ddf8-8011-a918-334fe2d9dde7)
 ```python
 playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 
