@@ -1,45 +1,36 @@
 # 🚀✨ **Workshop 2: 📊 Visualize AI Data on HPC!** ✨🚀
 
-# 🎯 **Goal**
+## 🎯 **Goal**
 
 📊 Learn how to **clean, analyze, and visualize** real-world datasets using Python tools like Pandas and Seaborn. No prior experience needed—just bring your **curiosity and creativity**! 🚀
 
 ---
 ## 📌 **What You Will Learn 🧠💡**
 
-✅ Access HPC Terminal via JupyterHub – Log in and navigate CSUSB HPC 🖥️
-
-✅ Install Dependencies and Download Dataset – Set up tools and fetch real-world data 📂🔍
-
-✅ Load and Clean the Dataset – Handle missing values and prepare data for analysis 🧹✨
-
-✅ Visualize Data with Charts – Create bar charts, scatter plots, and histograms 📊🎨
-
-✅ Save and Transfer Cleaned Data – Store processed data and download it locally 💾🔄
+✅ Access HPC Terminal via JupyterHub – Log in and navigate CSUSB HPC 🖥️<br>
+✅ Install Dependencies and Download Dataset – Set up tools and fetch real-world data 📂🔍<br>
+✅ Load and Clean the Dataset – Handle missing values and prepare data for analysis 🧹✨<br>
+✅ Visualize Data with Charts – Create bar charts, scatter plots, and histograms 📊🎨<br>
+✅ Save and Transfer Cleaned Data – Store processed data and download it locally 💾🔄<br>
 
 ---
 
 
 ## 🔍 **1: Access HPC Terminal via JupyterHub**
 
-1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io).
-
-2️⃣ Click **CI Logon** to log in using your school account.
-
-3️⃣ Select the GPU model that best fits your needs
-
-4️⃣ After logging in, Welcome to JupyterLab.
-
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io).<br>
+2️⃣ Click **CI Logon** to log in using your school account.<br>
+3️⃣ Select the GPU model that best fits your needs.<br>
+4️⃣ After logging in, Welcome to JupyterLab.<br>
 ✅ You're ready to go!
 
 ---
 
 ## 💻 **2. Install Dependencies, Setup Kaggle, and Download Dataset**
 
-### **Step 1: Open Terminal in JupyterLab**
-1️⃣ **Click Terminal to open a command-line interface**  
-
-2️⃣ In the terminal, paste and run the following commands:
+### **Open Terminal in JupyterLab**
+1️⃣ **Click Terminal to open a command-line interface** <br> 
+2️⃣ In the terminal, paste and run the following commands:<br>
 
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cfd2f4-b0ec-8011-9d19-9381a2369495)
 
@@ -61,7 +52,7 @@ unzip google-playstore-apps.zip
 ls -lh
 ```
 
-▶ **Click Run (▶) and check the output.**
+3️⃣ **Click Run (▶) and check the output.**
 
 ✅ Dependencies installed, Kaggle configured, and dataset downloaded successfully! 🎉
 
@@ -72,15 +63,13 @@ ls -lh
 
 ## 💾 **3: Load the Dataset into Jupyter Notebook**
 
-### **Step 2: Open the /playstore_data/ Directory**
-1️⃣ Navigate to **/playstore_data/** in JupyterLab.  
-
+### **Step 1: Open the /playstore_data/ Directory**
+1️⃣ Navigate to **/playstore_data/** in JupyterLab.<br>
 2️⃣ Inside the folder, create a new **Python 3 (ipykernel)** notebook.  
 
-### **Step 3: Run the Following Code in a New Cell**
-1️⃣ In the next available cell, add the following code.
-
-2️⃣ Paste and run the following code:
+### **Step 2: Run the Following Code in a New Cell**
+3️⃣ In the next available cell, add the following code.<br>
+4️⃣ Paste and run the following code:<br>
 
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad0ae-d564-8011-ac8c-0108237ee338)
 
@@ -94,7 +83,7 @@ playstore_df = pd.read_csv("~/playstore_data/Google-Playstore.csv")
 playstore_df.head()
 ```
 
-▶ **Click Run (▶) and check the output.**
+5️⃣ **Click Run (▶) and check the output.**
 
 ✅ You should now see your dataset displayed! 🎉
 
@@ -104,11 +93,10 @@ playstore_df.head()
 
 ## 🧹 **4. Cleaning the Data**
 
-### **Step 4: Run the Following Code in a New Cell**
+###Run the Following Code in a New Cell**
 
-1️⃣ In the next available cell, add the following code.
-
-2️⃣ Paste and run the following code:
+1️⃣ In the next available cell, add the following code.<br>
+2️⃣ Paste and run the following code:<br>
 
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cfd623-b2e4-8011-a920-cd79f3b128f2)
 
@@ -127,9 +115,7 @@ playstore_df.head()  # Show cleaned data table
 print(playstore_df.columns) 
 ```
 
-▶ **Click Run (▶) and check the output.**
-
-
+3️⃣ **Click Run (▶) and check the output.**
 
 ✅ No more missing values! Everything is clean and ready for analysis. 🎉
 
@@ -139,11 +125,10 @@ print(playstore_df.columns)
 
 ### 📊 **Bar Chart: Trending Video Categories**
 
-### **Step 5: Add a New Code Cell**
+### **Step 1: Add a New Code Cell**
 
-1️⃣ Click **+ Code** to add another code cell.
-
-2️⃣ Copy and paste the following code:
+1️⃣ Click **+ Code** to add another code cell.<br>
+2️⃣ Copy and paste the following code:<br>
 
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cfd33d-4c88-8011-bb42-42bf827bb5b1)
 
@@ -168,7 +153,7 @@ plt.show()
 
 ```
 
-▶ **Click Run (▶) and check the output.**
+3️⃣ **Click Run (▶) and check the output.**
 
 🎯 Challenge: Modify the dataset by changing the x-axis column in the bar chart from "Category" to "Content Rating".
 
@@ -176,15 +161,12 @@ plt.show()
 
 ✅ This will show the distribution of trending videos across different categories.
 
----
-
 ### 📊 **Scatter Plot: Engagement Analysis (Likes vs. Dislikes)**
 
-### **Step 6: Add a New Code Cell**
+### **Step 2: Add a New Code Cell**
 
-1️⃣ Click **+ Code** to add another code cell.
-
-2️⃣ Copy and paste the following code:
+1️⃣ Click **+ Code** to add another code cell.<br>
+2️⃣ Copy and paste the following code:<br>
 
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cfd381-d25c-8011-87d7-fb11026ac137)
 
@@ -204,19 +186,16 @@ plt.show()
 
 ```
 
-▶ **Click Run (▶) and check the output.**
+3️⃣ **Click Run (▶) and check the output.**
 
 ✅ This will help analyze the engagement dynamics on trending videos.
 
----
-
 ### 📊 **Histogram: App Ratings**
 
-### **Step 7: Add a New Code Cell**
+### **Step 3: Add a New Code Cell**
 
-1️⃣ Click **+ Code** to add another code cell.
-
-2️⃣ Copy and paste the following code:
+1️⃣ Click **+ Code** to add another code cell.<br>
+2️⃣ Copy and paste the following code:<br>
 
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad211-0d0c-8011-8135-a47809d946e2)
 
@@ -230,7 +209,7 @@ plt.ylabel("Frequency")  # Label for Y-axis
 plt.show()  # Display the plot
 ```
 
-▶ **Click Run (▶) and check the output.**
+3️⃣ **Click Run (▶) and check the output.**
 
 ✅ A colorful histogram appears, showing app rating trends! 🎉
 
@@ -238,11 +217,10 @@ plt.show()  # Display the plot
 
 ## 💾 **6: Save and Transfer Cleaned Data**
 
-### **Step 8: Save the Cleaned Dataset on HPC**
+### **Step 1: Save the Cleaned Dataset on HPC**
 
-1️⃣ Click **+ Code** to add another code cell.
-
-2️⃣ Copy and paste the following code:
+1️⃣ Click **+ Code** to add another code cell.<br>
+2️⃣ Copy and paste the following code:<br>
 
 
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad26e-8ffc-8011-ad71-81eb63ba4d02)
@@ -251,22 +229,18 @@ playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 
 ```
 
-▶ **Click Run (▶) and check the output.**
+3️⃣ **Click Run (▶) and check the output.**
 
 
 ✅ The cleaned dataset is now saved on HPC.
 
-### **Step 9: Download Data to Your Local Machine via JupyterLab**
+### **Step 2: Download Data to Your Local Machine via JupyterLab**
 
-1️⃣ Open JupyterLab in your browser.
-
-2️⃣ Navigate to the folder **`youtube_trending`** where your cleaned dataset is stored.
-
-3️⃣ Right-click on **`cleaned_youtube_trending.csv`** and select **Download**.
-
-4️⃣ The file will be saved to your local computer.
-
-✅ Now you have the cleaned dataset on your local machine! 🎉
+1️⃣ Open JupyterLab in your browser.<br>
+2️⃣ Navigate to the folder **`youtube_trending`** where your cleaned dataset is stored.<br>
+3️⃣ Right-click on **`cleaned_youtube_trending.csv`** and select **Download**.<br>
+4️⃣ The file will be saved to your local computer.<br>
+✅ Now you have the cleaned dataset on your local machine! 🎉<br>
 
 ---
 
@@ -280,7 +254,7 @@ playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 ✅ Analyze and visualize data with Python 📊🎨  
 ✅ Save and transfer your work from HPC 🚀  
 
-🚀 **Next Workshop: Building an AI Model on HPC! 🤖**  
+🚀 **Next Workshop: [Building an AI Model on HPC!🤖](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/)**  
 
 ## 🔗 **Additional Resources**  
 
