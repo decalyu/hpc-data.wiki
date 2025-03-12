@@ -155,11 +155,15 @@ plt.show()
 
 3️⃣ **Click Run (▶) and check the output.**
 
+✅ This will show the distribution of trending videos across different categories.
+
+<img src="https://github.com/user-attachments/assets/f1b02bca-fee0-474e-8e44-d92fe9586a74" width="500">
+
 🎯 Challenge: Modify the dataset by changing the x-axis column in the bar chart from "Category" to "Content Rating".
 
 💡 Extra Tip: Edit the sns.countplot(x=playstore_df["Category"]) section and replace "Category" with "Content Rating".
 
-✅ This will show the distribution of trending videos across different categories.
+
 
 ### 📊 **Scatter Plot: Engagement Analysis (Likes vs. Dislikes)**
 
@@ -190,6 +194,8 @@ plt.show()
 
 ✅ This will help analyze the engagement dynamics on trending videos.
 
+<img src="https://github.com/user-attachments/assets/2d168f74-9db8-4acd-b07b-594f16a784ac" width="500">
+
 ### 📊 **Histogram: App Ratings**
 
 ### **Step 3: Add a New Code Cell**
@@ -212,6 +218,8 @@ plt.show()  # Display the plot
 3️⃣ **Click Run (▶) and check the output.**
 
 ✅ A colorful histogram appears, showing app rating trends! 🎉
+
+<img src="https://github.com/user-attachments/assets/49801895-3673-4c37-80f7-5a11123f975b" width="500">
 
 ---
 
