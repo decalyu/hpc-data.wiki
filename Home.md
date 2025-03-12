@@ -245,8 +245,8 @@ playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 ### **Step 2: Download Data to Your Local Machine via JupyterLab**
 
 1️⃣ Open JupyterLab in your browser.<br>
-2️⃣ Navigate to the folder **`youtube_trending`** where your cleaned dataset is stored.<br>
-3️⃣ Right-click on **`cleaned_youtube_trending.csv`** and select **Download**.<br>
+2️⃣ Navigate to the folder **`playstore_data`** where your cleaned dataset is stored.<br>
+3️⃣ Right-click on **`cleaned_playstore_data.csv`** and select **Download**.<br>
 4️⃣ The file will be saved to your local computer.<br>
 ✅ Now you have the cleaned dataset on your local machine! 🎉<br>
 
