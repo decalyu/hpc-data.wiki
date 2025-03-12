@@ -68,8 +68,8 @@ ls -lh
 2️⃣ Inside the folder, create a new **Python 3 (ipykernel)** notebook.  
 
 ### **Step 2: Run the Following Code in a New Cell**
-3️⃣ In the next available cell, add the following code.<br>
-4️⃣ Paste and run the following code:<br>
+1️⃣ In the next available cell, add the following code.<br>
+2️⃣ Paste and run the following code:<br>
 
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad0ae-d564-8011-ac8c-0108237ee338)
 
@@ -83,7 +83,7 @@ playstore_df = pd.read_csv("~/playstore_data/Google-Playstore.csv")
 playstore_df.head()
 ```
 
-5️⃣ **Click Run (▶) and check the output.**
+3️⃣ **Click Run (▶) and check the output.**
 
 ✅ You should now see your dataset displayed! 🎉
 
@@ -93,7 +93,7 @@ playstore_df.head()
 
 ## 🧹 **4. Cleaning the Data**
 
-###Run the Following Code in a New Cell**
+### **Run the Following Code in a New Cell**
 
 1️⃣ In the next available cell, add the following code.<br>
 2️⃣ Paste and run the following code:<br>
@@ -117,7 +117,7 @@ print(playstore_df.columns)
 
 3️⃣ **Click Run (▶) and check the output.**
 
-✅ No more missing values! Everything is clean and ready for analysis. 🎉
+✅ No more missing values! Everything is clean and ready for analysis.🎉
 
 ---
 
@@ -155,17 +155,17 @@ plt.show()
 
 3️⃣ **Click Run (▶) and check the output.**
 
-✅ This will show the distribution of trending videos across different categories.
+✅ This will show the distribution of trending videos across different categories🎉
 
 <img src="https://github.com/user-attachments/assets/f1b02bca-fee0-474e-8e44-d92fe9586a74" width="500">
 
 🎯 Challenge: Modify the dataset by changing the x-axis column in the bar chart from "Category" to "Content Rating".
 
-💡 Extra Tip: Edit the sns.countplot(x=playstore_df["Category"]) section and replace "Category" with "Content Rating".
+💡 Extra Tip: Edit the `sns.countplot y=playstore_df["Category"]`.
 
 
 
-### 📊 **Scatter Plot: Engagement Analysis (Likes vs. Dislikes)**
+### 📊 Scatter Plot: App Ratings vs. Number of Ratings**
 
 ### **Step 2: Add a New Code Cell**
 
@@ -192,7 +192,7 @@ plt.show()
 
 3️⃣ **Click Run (▶) and check the output.**
 
-✅ This will help analyze the engagement dynamics on trending videos.
+✅ A dynamic scatter plot appears, revealing app rating trends! 🎉
 
 <img src="https://github.com/user-attachments/assets/2d168f74-9db8-4acd-b07b-594f16a784ac" width="500">
 
@@ -240,7 +240,7 @@ playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 3️⃣ **Click Run (▶) and check the output.**
 
 
-✅ The cleaned dataset is now saved on HPC.
+✅ The cleaned dataset is now saved on HPC🎉
 
 ### **Step 2: Download Data to Your Local Machine via JupyterLab**
 
