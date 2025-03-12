@@ -268,7 +268,7 @@ playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 
 - [JupyterBook: Introduction](https://jupyterbook.org/en/stable/intro.html) 
 - [JupyterBook: Interactive data visualization](https://jupyterbook.org/en/stable/interactive/interactive.html)  
-- [Microsoft Learn: Introduction to HPC](https://learn.microsoft.com/en-us/training/modules/intro-to-hpc/) 
+- [Get started with Microsoft data analytics](https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/) 
 
 🎉 **You did it! Keep exploring AI, and see you at the next workshop!** 🚀
 
