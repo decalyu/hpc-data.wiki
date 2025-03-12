@@ -32,7 +32,7 @@
 1️⃣ **Click Terminal to open a command-line interface** <br> 
 2️⃣ In the terminal, paste and run the following commands:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cfd2f4-b0ec-8011-9d19-9381a2369495)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0edbf-a464-8011-b60f-390ee696fcdb)
 
 ```bash
 # Install essential Python libraries for data analysis and visualization
@@ -71,7 +71,7 @@ ls -lh
 1️⃣ In the next available cell, add the following code.<br>
 2️⃣ Paste and run the following code:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad0ae-d564-8011-ac8c-0108237ee338)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0ee35-6248-8011-a0d8-5578e5d315ed)
 
 ```python
 import pandas as pd  # Pandas helps us handle structured data
@@ -98,7 +98,7 @@ playstore_df.head()
 1️⃣ In the next available cell, add the following code.<br>
 2️⃣ Paste and run the following code:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cfd623-b2e4-8011-a920-cd79f3b128f2)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0eea7-73f4-8011-ab8a-733fa16ebe03)
 
 ```python
 # Check for missing values
@@ -130,7 +130,7 @@ print(playstore_df.columns)
 1️⃣ Click **+ Code** to add another code cell.<br>
 2️⃣ Copy and paste the following code:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cfd33d-4c88-8011-bb42-42bf827bb5b1)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0ef0d-dfd4-8011-a30d-fa243b4e6518)
 
 ```python
 import matplotlib.pyplot as plt  # Import Matplotlib for creating plots
@@ -172,7 +172,7 @@ plt.show()
 1️⃣ Click **+ Code** to add another code cell.<br>
 2️⃣ Copy and paste the following code:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cfd381-d25c-8011-87d7-fb11026ac137)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0ef8e-3478-8011-8cc7-63dcd03313e2)
 
 ```python
 # Set the figure size to improve readability
@@ -203,7 +203,7 @@ plt.show()
 1️⃣ Click **+ Code** to add another code cell.<br>
 2️⃣ Copy and paste the following code:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad211-0d0c-8011-8135-a47809d946e2)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0efd8-4ac8-8011-a311-6e17f5460971)
 
 ```python
 # Create a histogram of app ratings
@@ -231,7 +231,7 @@ plt.show()  # Display the plot
 2️⃣ Copy and paste the following code:<br>
 
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cad26e-8ffc-8011-ad71-81eb63ba4d02)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0f014-0544-8011-a6b7-7b2eeebfa10f)
 ```python
 playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 
